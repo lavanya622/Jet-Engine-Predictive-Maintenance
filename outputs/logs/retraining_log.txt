@@ -1,0 +1,157 @@
+[2026-11-26 15:00:56] Starting src/preprocessing.py
+[2026-11-26 15:01:26] Training engines: 80
+Validation engines: 20
+Constant features removed: ['setting_3', 'sensor_1', 'sensor_5', 'sensor_10', 'sensor_16', 'sensor_18', 'sensor_19']
+Selected features: 17
+
+Preprocessing completed successfully!
+Scaler fitted only on training engines.
+Processed data saved.
+
+[2026-11-26 15:01:26] Completed src/preprocessing.py
+[2026-11-26 15:01:26] Starting src/train.py
+[2026-11-26 15:01:48] ===== RANDOM FOREST MODEL TRAINING =====
+
+Input Features Shape: (20631, 17)
+Target Shape: (20631,)
+
+Training Rows: 16561
+Validation Rows: 4070
+
+Training Started...
+
+===== MODEL PERFORMANCE =====
+MAE: 12.37
+RMSE: 17.04
+
+Model saved successfully!
+Random Forest Training Completed!
+
+[2026-11-26 15:01:48] Completed src/train.py
+[2026-11-26 15:01:48] Starting src/train_lstm.py
+[2026-11-26 15:07:30] ===== LSTM MODEL TRAINING =====
+Training device: cpu
+
+Training sequences: (14241, 30, 17)
+Validation sequences: (3490, 30, 17)
+
+Training Started...
+Epoch [1/15] Training Loss: 7246.9811
+Epoch [2/15] Training Loss: 6021.3395
+Epoch [3/15] Training Loss: 5153.0877
+Epoch [4/15] Training Loss: 4409.3253
+Epoch [5/15] Training Loss: 3766.0839
+Epoch [6/15] Training Loss: 3206.8029
+Epoch [7/15] Training Loss: 2737.5627
+Epoch [8/15] Training Loss: 2325.6778
+Epoch [9/15] Training Loss: 1982.9075
+Epoch [10/15] Training Loss: 1687.0547
+Epoch [11/15] Training Loss: 1430.4224
+Epoch [12/15] Training Loss: 1212.3467
+Epoch [13/15] Training Loss: 1028.4488
+Epoch [14/15] Training Loss: 872.3861
+Epoch [15/15] Training Loss: 744.1558
+
+===== LSTM MODEL PERFORMANCE =====
+MAE: 20.34
+RMSE: 26.25
+
+LSTM model saved successfully!
+LSTM Training Completed!
+
+[2026-11-26 15:07:30] Completed src/train_lstm.py
+[2026-11-26 15:07:30] Scheduled retraining completed successfully.
+[2026-11-26 15:35:03] Starting src/preprocessing.py
+[2026-11-26 15:37:42] Training engines: 80
+Validation engines: 20
+Constant features removed: ['setting_3', 'sensor_1', 'sensor_5', 'sensor_10', 'sensor_16', 'sensor_18', 'sensor_19']
+Selected features: 17
+
+Preprocessing completed successfully!
+Scaler fitted only on training engines.
+Processed data saved.
+
+[2026-11-26 15:37:42] Completed src/preprocessing.py
+[2026-11-26 15:37:42] Starting src/train.py
+[2026-11-26 15:39:27] ===== RANDOM FOREST MODEL TRAINING =====
+
+Input Features Shape: (20631, 17)
+Target Shape: (20631,)
+
+Training Rows: 16561
+Validation Rows: 4070
+
+Training Started...
+
+===== MODEL PERFORMANCE =====
+MAE: 12.37
+RMSE: 17.04
+
+Model saved successfully!
+Random Forest Training Completed!
+
+[2026-11-26 15:39:27] Completed src/train.py
+[2026-11-26 15:39:27] Starting src/train_lstm.py
+[2026-11-26 17:41:06] Starting src/preprocessing.py
+[2026-11-26 17:42:11] Training engines: 80
+Validation engines: 20
+Constant features removed: ['setting_3', 'sensor_1', 'sensor_5', 'sensor_10', 'sensor_16', 'sensor_18', 'sensor_19']
+Selected features: 17
+
+Preprocessing completed successfully!
+Scaler fitted only on training engines.
+Processed data saved.
+
+[2026-11-26 17:42:11] Completed src/preprocessing.py
+[2026-11-26 17:42:11] Starting src/train.py
+[2026-11-26 17:42:53] ===== RANDOM FOREST MODEL TRAINING =====
+
+Input Features Shape: (20631, 17)
+Target Shape: (20631,)
+
+Training Rows: 16561
+Validation Rows: 4070
+
+Training Started...
+
+===== MODEL PERFORMANCE =====
+MAE: 12.37
+RMSE: 17.04
+
+Model saved successfully!
+Random Forest Training Completed!
+
+[2026-11-26 17:42:54] Completed src/train.py
+[2026-11-26 17:42:54] Starting src/train_lstm.py
+[2026-11-26 17:51:13] ===== LSTM MODEL TRAINING =====
+Training device: cpu
+
+Training sequences: (14241, 30, 17)
+Validation sequences: (3490, 30, 17)
+
+Training Started...
+Epoch [1/15] Training Loss: 7246.9811
+Epoch [2/15] Training Loss: 6021.3395
+Epoch [3/15] Training Loss: 5153.0877
+Epoch [4/15] Training Loss: 4409.3253
+Epoch [5/15] Training Loss: 3766.0839
+Epoch [6/15] Training Loss: 3206.8029
+Epoch [7/15] Training Loss: 2737.5627
+Epoch [8/15] Training Loss: 2325.6778
+Epoch [9/15] Training Loss: 1982.9075
+Epoch [10/15] Training Loss: 1687.0547
+Epoch [11/15] Training Loss: 1430.4224
+Epoch [12/15] Training Loss: 1212.3467
+Epoch [13/15] Training Loss: 1028.4488
+Epoch [14/15] Training Loss: 872.3861
+Epoch [15/15] Training Loss: 744.1558
+
+===== LSTM MODEL PERFORMANCE =====
+MAE: 20.34
+RMSE: 26.25
+
+LSTM model saved successfully!
+LSTM Training Completed!
+
+[2026-11-26 17:51:13] Completed src/train_lstm.py
+[2026-11-26 17:51:13] Scheduled retraining completed successfully.
